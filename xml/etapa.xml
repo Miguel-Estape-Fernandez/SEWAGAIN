@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE etapa SYSTEM "etapa.dtd">
+<!-- Xml con la información de la ruta seccionada de la vueta españa-->
+<etapa nombre="Alcaraz a Elche de la Sierra" numero="10" fecha="01-09-2026" tiempoGanador="100000" tipo="llana">
+    <longitudEtapa unidades="km"> 1000 </longitudEtapa>
+    <desnivel unidades="km"> 1000 </desnivel>
+    <ciudadInicio> Alcaraz </ciudadInicio>
+    <ciudadFinal> Elche de la Sierra </ciudadFinal>
+    <referencias>
+        <referencia> a </referencia>
+        <referencia> b </referencia>
+        <referencia> c </referencia>
+    </referencias>
+    <fotos>
+        <foto> a.png </foto>
+        <foto> b.png </foto>
+        <foto> c.png </foto>
+    </fotos>
+    <videos>
+        <video> a.mp4 </video>
+        <video> b.mp4 </video>
+        <video> c.mp4 </video>
+    </videos>
+    <audios>
+        <audio> a.mp3 </audio>
+        <audio> b.mp3 </audio>
+        <audio> c.mp3 </audio>
+    </audios>
+    <salida>
+        <coordenadas>
+            <longitud unidades="grados decimales"> 1</longitud>
+            <latitud unidades="grados decimales"> 2</latitud>
+            <altitud unidades="grados decimales"> 3</altitud>
+        </coordenadas>
+    </salida>
+    <meta>
+        <coordenadas>
+            <longitud unidades="grados decimales"> 1</longitud>
+            <latitud unidades="grados decimales"> 2</latitud>
+            <altitud unidades="grados decimales"> 3</altitud>
+        </coordenadas>
+    </meta>
+    <hitos>
+        <puertoDeMontaña nombre="a" categoria="3ª" bonificado="no">
+            <coordenadas>
+                <longitud unidades="grados decimales"> 1</longitud>
+                <latitud unidades="grados decimales"> 2</latitud>
+                <altitud unidades="grados decimales"> 3</altitud>
+            </coordenadas>
+        </puertoDeMontaña>
+        <sprint bonificado="no">
+            <coordenadas>
+                <longitud unidades="grados decimales"> 1</longitud>
+                <latitud unidades="grados decimales"> 2</latitud>
+                <altitud unidades="grados decimales"> 3</altitud>
+            </coordenadas>
+        </sprint>
+    </hitos>
+    <puntos>
+        <punto nombre="a">
+            <coordenadas>
+                <longitud unidades="grados decimales"> 1</longitud>
+                <latitud unidades="grados decimales"> 2</latitud>
+                <altitud unidades="grados decimales"> 3</altitud>
+            </coordenadas>
+        </punto>
+        <punto nombre="b">
+            <coordenadas>
+                <longitud unidades="grados decimales"> 1</longitud>
+                <latitud unidades="grados decimales"> 2</latitud>
+                <altitud unidades="grados decimales"> 3</altitud>
+            </coordenadas>
+        </punto>
+        <punto nombre="c">
+            <coordenadas>
+                <longitud unidades="grados decimales"> 1</longitud>
+                <latitud unidades="grados decimales"> 2</latitud>
+                <altitud unidades="grados decimales"> 3</altitud>
+            </coordenadas>
+        </punto>
+    </puntos>
+    <clasificacion>
+        <clasificacionEtapa>
+            <clasificado posicion="1" diferenciaDeTiempo="0.0"> A </clasificado>
+            <clasificado posicion="2" diferenciaDeTiempo="1.0"> A </clasificado>
+            <clasificado posicion="3" diferenciaDeTiempo="2.0"> A </clasificado>
+        </clasificacionEtapa> 
+        <clasificacionGeneral>
+            <clasificado posicion="1" diferenciaDeTiempo="0.0"> A </clasificado>
+            <clasificado posicion="2" diferenciaDeTiempo="0.0"> A </clasificado>
+            <clasificado posicion="3" diferenciaDeTiempo="0.0"> A </clasificado>
+        </clasificacionGeneral>
+        <clasificacionEquipos>
+            <clasificado posicion="1" diferenciaDeTiempo="0.0"> A </clasificado>
+            <clasificado posicion="2" diferenciaDeTiempo="0.0"> A </clasificado>
+            <clasificado posicion="3" diferenciaDeTiempo="0.0"> A </clasificado>
+        </clasificacionEquipos>
+    </clasificacion>
+</etapa>

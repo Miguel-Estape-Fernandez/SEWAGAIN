@@ -1,0 +1,488 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Xml con la información de la ruta seccionada de la vueta españa-->
+
+<etapa xmlns="http://www.uniovi.es" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.uniovi.es etapa.xsd"
+     nombre="Alcaraz a Elche de la Sierra" numero="10" fecha="2026-09-01" tiempoGanador="PT4H07M41S" tipo="llana">
+    
+    <longitudEtapa unidades="km"> 184.7 </longitudEtapa>
+    <desnivel unidades="km"> 1000 </desnivel>
+    <ciudadInicio> Alcaraz </ciudadInicio>
+    <ciudadFinal> Elche de la Sierra </ciudadFinal>
+    <referencias>
+        <referencia> https://www.lavuelta.es/es/etapa-10 </referencia>
+        <referencia> https://es.wikipedia.org/wiki/Alcaraz </referencia>
+        <referencia> https://es.wikipedia.org/wiki/Elche_de_la_Sierra </referencia>
+    </referencias>
+    <fotos>
+        <foto> multimedia/Alcaraz.png </foto>
+        <foto> multimedia/Elche_de_la_sierra.png </foto>
+        <foto> multimedia/foto_etapa.png </foto>
+    </fotos>
+    <videos>
+        <video> multimedia/etapa1.mp4 </video>
+        <video> multimedia/etapa2.mp4 </video>
+        <video> multimedia/etapa3.mp4 </video>
+    </videos>
+    <audios>
+        <audio> multimedia/etapa1.mp3 </audio>
+        <audio> multimedia/etapa2.mp3 </audio>
+        <audio> multimedia/etapa3.mp3 </audio>
+    </audios>
+    <salida>
+        <coordenadas>
+            <longitud unidades="grados decimales"> -2.492611111111111 </longitud>
+            <latitud unidades="grados decimales"> 38.6701944 </latitud>
+            <altitud unidades="metros"> 839 </altitud>
+        </coordenadas>
+    </salida>
+    <meta>
+        <coordenadas>
+            <longitud unidades="grados decimales">-2.0495277777777776</longitud>
+            <latitud unidades="grados decimales">38.4521389</latitud>
+            <altitud unidades="metros">644</altitud>
+        </coordenadas>
+    </meta>
+    <hitos>
+        <puertoDeMontaña nombre="Puerto del Peralejo" categoria="3ª" bonificado="false">
+            <coordenadas>
+            
+                <longitud unidades="grados decimales">-2.282468</longitud>
+                <latitud unidades="grados decimales">38.491452</latitud>
+                <altitud unidades="grados decimales"> 1132 </altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>47.6</distanciaDesdeSalida>
+        </puertoDeMontaña>
+        <puertoDeMontaña nombre="Puerto de Ayna" categoria="3ª" bonificado="false">
+            <coordenadas>
+
+                <longitud unidades="grados decimales">38.580535</longitud>
+                <latitud unidades="grados decimales">-2.037346</latitud>
+                <altitud unidades="metros"> 950 </altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>86.3</distanciaDesdeSalida>
+        </puertoDeMontaña>
+        <sprint bonificado="false">
+            <coordenadas>
+                <longitud unidades="grados decimales">38.511782</longitud>
+                <latitud unidades="grados decimales">-1.697155</latitud>
+                <altitud unidades="metros">546</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>125</distanciaDesdeSalida>
+        </sprint>
+        <puertoDeMontaña nombre="Puerto de Socovos" categoria="3ª" bonificado="false">
+            <coordenadas>
+                <longitud unidades="grados decimales">38.349683</longitud>
+                <latitud unidades="grados decimales"> -1.974016</latitud>
+                <altitud unidades="grados decimales"> 782 </altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>163.3</distanciaDesdeSalida>
+        </puertoDeMontaña>
+
+    </hitos>
+    <puntos>
+        <punto nombre="Alcaraz">
+            <coordenadas>
+                <longitud unidades="grados decimales">-2.492611111111111</longitud>
+                <latitud unidades="grados decimales">38.6701944</latitud>
+                <altitud unidades="grados decimales">839</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>0.0</distanciaDesdeSalida>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitud unidades="grados decimales">-2.546052</longitud>
+                <latitud unidades="grados decimales">38.664403</latitud>
+                <altitud unidades="grados decimales">824.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>0.745</distanciaDesdeSalida>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitud unidades="grados decimales">-2.565788</longitud>
+                <latitud unidades="grados decimales">38.645811</latitud>
+                <altitud unidades="grados decimales">814.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>3.5</distanciaDesdeSalida>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitud unidades="grados decimales">-2.567605</longitud>
+                <latitud unidades="grados decimales">38.623205</latitud>
+                <altitud unidades="grados decimales">834.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>6.001</distanciaDesdeSalida>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitud unidades="grados decimales">-2.554289</longitud>
+                <latitud unidades="grados decimales">38.616523</latitud>
+                <altitud unidades="grados decimales">882.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>7.53</distanciaDesdeSalida>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitud unidades="grados decimales">-2.557476</longitud>
+                <latitud unidades="grados decimales">38.612374</latitud>
+                <altitud unidades="grados decimales">895.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>8.08</distanciaDesdeSalida>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitud unidades="grados decimales">-2.55764</longitud>
+                <latitud unidades="grados decimales">38.612265</latitud>
+                <altitud unidades="grados decimales">920.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>8.1</distanciaDesdeSalida>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitud unidades="grados decimales">-2.562741</longitud>
+                <latitud unidades="grados decimales">38.601043</latitud>
+                <altitud unidades="grados decimales">898.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>9.64</distanciaDesdeSalida>
+        </punto>
+
+        <punto nombre="avenida constitucion">
+            <coordenadas>
+                <longitud unidades="grados decimales">-2.550912</longitud>
+                <latitud unidades="grados decimales">38.593685</latitud>
+                <altitud unidades="grados decimales">914.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>11</distanciaDesdeSalida>
+        </punto>
+
+        <punto nombre="solana del collado de los Chaparros">
+            <coordenadas>
+                <longitud unidades="grados decimales">-2.512347</longitud>
+                <latitud unidades="grados decimales">38.575627</latitud>
+                <altitud unidades="grados decimales">1038.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>15.1</distanciaDesdeSalida>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitud unidades="grados decimales">-2.500907</longitud>
+                <latitud unidades="grados decimales">38.551612</latitud>
+                <altitud unidades="grados decimales">1101.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>18.3</distanciaDesdeSalida>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitud unidades="grados decimales">-2.512339</longitud>
+                <latitud unidades="grados decimales">38.538384</latitud>
+                <altitud unidades="grados decimales">1142.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>20.2</distanciaDesdeSalida>
+        </punto>
+
+        <punto nombre="Puerto de las Cruzetas">
+            <coordenadas>
+                <longitud unidades="grados decimales">-2.508850</longitud>
+                <latitud unidades="grados decimales">38.516410</latitud>
+                <altitud unidades="grados decimales">1284.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>23.3</distanciaDesdeSalida>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitud unidades="grados decimales">-2.499672</longitud>
+                <latitud unidades="grados decimales">38.509861</latitud>
+                <altitud unidades="grados decimales">1172.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>25.2</distanciaDesdeSalida>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitud unidades="grados decimales">-2.446479</longitud>
+                <latitud unidades="grados decimales">38.497995</latitud>
+                <altitud unidades="grados decimales">980.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>30.6</distanciaDesdeSalida>
+        </punto>
+
+        <punto nombre="Ríopar">
+            <coordenadas>
+                <longitud unidades="grados decimales">-2.417307</longitud>
+                <latitud unidades="grados decimales">38.499058</latitud>
+                <altitud unidades="grados decimales">966.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>33.2</distanciaDesdeSalida>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitud unidades="grados decimales">-2.347946</longitud>
+                <latitud unidades="grados decimales">38.484659</latitud>
+                <altitud unidades="grados decimales">908.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>40.1</distanciaDesdeSalida>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitud unidades="grados decimales">-2.282468</longitud>
+                <latitud unidades="grados decimales">38.491452</latitud>
+                <altitud unidades="grados decimales">1132.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>47.6</distanciaDesdeSalida>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitud unidades="grados decimales">-2.220368</longitud>
+                <latitud unidades="grados decimales">38.484051</latitud>
+                <altitud unidades="grados decimales">975.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>53.6</distanciaDesdeSalida>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitud unidades="grados decimales">-2.220368</longitud>
+                <latitud unidades="grados decimales">38.484051</latitud>
+                <altitud unidades="grados decimales">1071.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>58.3</distanciaDesdeSalida>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitud unidades="grados decimales">-2.116212</longitud>
+                <latitud unidades="grados decimales">38.524993</latitud>
+                <altitud unidades="grados decimales">1018.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>67.5</distanciaDesdeSalida>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitud unidades="grados decimales">-2.111930</longitud>
+                <latitud unidades="grados decimales">38.548810</latitud>
+                <altitud unidades="grados decimales">753.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>73.9</distanciaDesdeSalida>
+        </punto>
+
+        <punto nombre="Aýna">
+            <coordenadas>
+                <longitud unidades="grados decimales">-2.071055</longitud>
+                <latitud unidades="grados decimales">38.553346</latitud>
+                <altitud unidades="grados decimales">695.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>79.8</distanciaDesdeSalida>
+        </punto>
+
+        <punto nombre="Puerto de Aýna">
+            <coordenadas>
+                <longitud unidades="grados decimales">-2.037346</longitud>
+                <latitud unidades="grados decimales">38.580535</latitud>
+                <altitud unidades="grados decimales">950.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>86.3</distanciaDesdeSalida>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitud unidades="grados decimales">-2.027074</longitud>
+                <latitud unidades="grados decimales">38.594382</latitud>
+                <altitud unidades="grados decimales">903.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>88.4</distanciaDesdeSalida>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitud unidades="grados decimales">-1.983933</longitud>
+                <latitud unidades="grados decimales">38.576883</latitud>
+                <altitud unidades="grados decimales">823.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>92.6</distanciaDesdeSalida>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitud unidades="grados decimales">-1.970511</longitud>
+                <latitud unidades="grados decimales">38.577813</latitud>
+                <altitud unidades="grados decimales">807.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>93.9</distanciaDesdeSalida>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitud unidades="grados decimales">-1.945637</longitud>
+                <latitud unidades="grados decimales">38.553340</latitud>
+                <altitud unidades="grados decimales">747.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>97.7</distanciaDesdeSalida>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitud unidades="grados decimales">-1.915693</longitud>
+                <latitud unidades="grados decimales">38.552445</latitud>
+                <altitud unidades="grados decimales">642.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>100</distanciaDesdeSalida>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitud unidades="grados decimales">-1.896148</longitud>
+                <latitud unidades="grados decimales">38.542590</latitud>
+                <altitud unidades="grados decimales">607.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>103</distanciaDesdeSalida>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitud unidades="grados decimales">-1.781525</longitud>
+                <latitud unidades="grados decimales">38.517915</latitud>
+                <altitud unidades="grados decimales">611.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>113</distanciaDesdeSalida>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitud unidades="grados decimales">-1.780915</longitud>
+                <latitud unidades="grados decimales">38.513163</latitud>
+                <altitud unidades="grados decimales">590.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>114</distanciaDesdeSalida>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitud unidades="grados decimales">-1.732503</longitud>
+                <latitud unidades="grados decimales">38.517726</latitud>
+                <altitud unidades="grados decimales">551.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>119</distanciaDesdeSalida>
+        </punto>
+
+        <punto nombre="Heyín">
+            <coordenadas>
+                <longitud unidades="grados decimales">-1.697155</longitud>
+                <latitud unidades="grados decimales">38.511782</latitud>
+                <altitud unidades="grados decimales">546.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>125</distanciaDesdeSalida>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitud unidades="grados decimales">-1.776330</longitud>
+                <latitud unidades="grados decimales">38.474733</latitud>
+                <altitud unidades="grados decimales">443.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>133</distanciaDesdeSalida>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitud unidades="grados decimales">-1.814472</longitud>
+                <latitud unidades="grados decimales">38.440800</latitud>
+                <altitud unidades="grados decimales">502.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>144</distanciaDesdeSalida>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitud unidades="grados decimales">-1.885592</longitud>
+                <latitud unidades="grados decimales">38.420144</latitud>
+                <altitud unidades="grados decimales">458.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>151</distanciaDesdeSalida>
+        </punto>
+
+        <punto nombre="Emblase de Cenajo">
+            <coordenadas>
+                <longitud unidades="grados decimales">-1.935300</longitud>
+                <latitud unidades="grados decimales">38.406050</latitud>
+                <altitud unidades="grados decimales">573.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>157</distanciaDesdeSalida>
+        </punto>
+
+        <punto nombre="Puerto de Socovos">
+            <coordenadas>
+                <longitud unidades="grados decimales">-1.974016</longitud>
+                <latitud unidades="grados decimales">38.349683</latitud>
+                <altitud unidades="grados decimales">782.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>166</distanciaDesdeSalida>
+        </punto>
+
+        <punto nombre="Socovos">
+            <coordenadas>
+                <longitud unidades="grados decimales">-1.992254</longitud>
+                <latitud unidades="grados decimales">38.336983</latitud>
+                <altitud unidades="grados decimales">778.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>169</distanciaDesdeSalida>
+        </punto>
+
+        <punto>
+            <coordenadas>
+                <longitud unidades="grados decimales">-2.017496</longitud>
+                <latitud unidades="grados decimales">38.365720</latitud>
+                <altitud unidades="grados decimales">632.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>174</distanciaDesdeSalida>
+        </punto>
+
+        <punto nombre="Villares">
+            <coordenadas>
+                <longitud unidades="grados decimales">-2.034446</longitud>
+                <latitud unidades="grados decimales">38.433086</latitud>
+                <altitud unidades="grados decimales">564.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>181.9</distanciaDesdeSalida>
+        </punto>
+
+        <punto nombre="Elche de la Sierra">
+            <coordenadas>
+                <longitud unidades="grados decimales">-2.0495277777777776</longitud>
+                <latitud unidades="grados decimales">38.4521389</latitud>
+                <altitud unidades="grados decimales">664.000000</altitud>
+            </coordenadas>
+            <distanciaDesdeSalida>184.7</distanciaDesdeSalida>
+        </punto>
+    </puntos>
+
+    <clasificacion>
+        <clasificacionEtapa>
+            <clasificado posicion="1" diferenciaDeTiempo="PT0S"> Bastien Tronchon </clasificado>
+            <clasificado posicion="2" diferenciaDeTiempo="PT0S"> Magnus Cort </clasificado>
+            <clasificado posicion="3" diferenciaDeTiempo="PT0S"> Thibau Nys </clasificado>
+        </clasificacionEtapa> 
+        <clasificacionGeneral>
+            <clasificado posicion="1" diferenciaDeTiempo="PT0S"> Enric Mas </clasificado>
+            <clasificado posicion="2" diferenciaDeTiempo="PT01M18S"> Primoz Roglic </clasificado>
+            <clasificado posicion="3" diferenciaDeTiempo="PT01M39S"> Felix Gall </clasificado>
+        </clasificacionGeneral>
+        <clasificacionEquipos>
+            <clasificado posicion="1" diferenciaDeTiempo="PT0S"> Decathlon CMA CGM Team </clasificado>
+            <clasificado posicion="2" diferenciaDeTiempo="PT42M55S"> Netcompany INEOS Cycling Team </clasificado>
+            <clasificado posicion="3" diferenciaDeTiempo="PT50M12S"> XDS Astana Team </clasificado>
+        </clasificacionEquipos>
+    </clasificacion>
+</etapa>

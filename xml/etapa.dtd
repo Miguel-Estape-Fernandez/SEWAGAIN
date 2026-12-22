@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- solo una etapa -->
+<!ELEMENT etapa (longitudEtapa, desnivel, ciudadInicio,
+     ciudadFinal,referencias,fotos, videos, audios, salida, meta, hitos, puntos, clasificacion)>
+<!ATTLIST etapa nombre CDATA #REQUIRED>
+<!ATTLIST etapa numero CDATA #REQUIRED>
+<!ATTLIST etapa fecha CDATA #REQUIRED>
+<!ATTLIST etapa tiempoGanador CDATA #REQUIRED>
+<!ATTLIST etapa tipo CDATA #REQUIRED>
+
+<!ELEMENT longitudEtapa (#PCDATA)>
+<!ATTLIST longitudEtapa unidades CDATA #REQUIRED>
+
+<!ELEMENT desnivel (#PCDATA)>
+<!ATTLIST desnivel unidades CDATA #REQUIRED>
+
+<!ELEMENT ciudadInicio (#PCDATA)>
+
+<!ELEMENT ciudadFinal (#PCDATA)>
+
+<!ELEMENT referencias (referencia+)>
+<!ELEMENT referencia (#PCDATA)>
+
+<!ELEMENT fotos (foto+)>
+<!ELEMENT foto (#PCDATA)>
+
+<!ELEMENT videos (video+)>
+<!ELEMENT video (#PCDATA)>
+
+<!ELEMENT audios (audio+)>
+<!ELEMENT audio (#PCDATA)>
+
+<!ELEMENT coordenadas (longitud,latitud,altitud)>
+<!ELEMENT longitud (#PCDATA)>
+<!ELEMENT latitud (#PCDATA)>
+<!ELEMENT altitud (#PCDATA)>
+<!ATTLIST longitud unidades CDATA #REQUIRED>
+<!ATTLIST latitud unidades CDATA #REQUIRED>
+<!ATTLIST altitud unidades CDATA #REQUIRED>
+
+
+<!ELEMENT salida (coordenadas)>
+<!ELEMENT meta (coordenadas)>
+
+<!ELEMENT hitos ((puertoDeMontaña|sprint)+)>
+
+<!ELEMENT puertoDeMontaña (coordenadas)>
+<!ATTLIST puertoDeMontaña nombre CDATA #REQUIRED>
+<!ATTLIST puertoDeMontaña categoria CDATA #REQUIRED>
+<!ATTLIST puertoDeMontaña bonificado CDATA #REQUIRED>
+
+<!ELEMENT sprint (coordenadas)>
+<!ATTLIST sprint bonificado CDATA #REQUIRED>
+
+<!ELEMENT puntos (punto+)>
+<!ELEMENT punto (coordenadas)>
+<!ATTLIST punto nombre CDATA #IMPLIED>
+
+<!ELEMENT clasificacion (clasificacionEtapa, clasificacionGeneral, clasificacionEquipos)>
+<!ELEMENT clasificacionEtapa (clasificado+)>
+<!ELEMENT clasificacionGeneral (clasificado+)>
+<!ELEMENT clasificacionEquipos (clasificado+)>
+
+<!ELEMENT clasificado (#PCDATA)>
+<!ATTLIST clasificado posicion CDATA #REQUIRED>
+<!ATTLIST clasificado diferenciaDeTiempo CDATA #REQUIRED>

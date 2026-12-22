@@ -1,0 +1,186 @@
+/*Gama cromatica
+  Color principal(850031)
+    Contraste de 8.33:1 con color secundario
+    Contraste de 10.28:1 con blanco
+    Contraste de 2.04:1 con negro
+  Color secuncario (7AFFCE)
+    Contraste de 1.23:1 con color secundario
+    Contraste de 17.02:1 con blanco 
+*/
+
+:root{
+  --primary-color: #123B2A;; /* global scope */
+  --secondary-color: #F4E9D8;
+  --text-color: #000000;
+  --bg-850031: #FFFFFF;
+
+}
+
+/* Especificidad 001 */
+body {  
+  color: var(--text-color);
+  background-color: var(--bg-color);
+  font-family: Raleway, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 1rem;
+}
+
+/* Especificidad 001 */
+/*ADVERTENCIA: color de fondo heredado de body --bg-color */
+h1 {
+  color: var(--text-color);
+  text-transform: uppercase;
+}
+
+/* Especificidad 001 */
+/*ADVERTENCIA: color de fondo heredado de body --bg-color */
+h2 {
+  color: var(--text-color);
+  text-transform: uppercase;
+}
+
+/* Especificidad 001 */
+/*ADVERTENCIA: color de fondo heredado de body --bg-color */
+h3 {
+  color: var(--text-color);
+}
+
+/* Especificidad 001 */
+/*ADVERTENCIA: color de fondo heredado de body --bg-color */
+h4 {
+  color: var(--text-color);
+}
+
+/* Especificidad 002 */
+/*ADVERTENCIA: color de fondo heredado de nav --primary-color */
+nav a[aria-current="page"] {
+    color: var(--secondary-color);
+    font-weight: bold;
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
+}
+
+/*Especifidad 001*/
+header {
+  background-color: var(--primary-color);
+}
+
+/*Especifidad 001*/
+footer{
+  background-color: var(--primary-color);
+  color: var(--secondary-color-color);
+}
+
+/* Especificidad 002, 002 */
+/*ADVERTENCIA: color de fondo heredado de header y footer --primary-color */
+header a, footer a {
+  color: var(--secondary-color);
+  text-decoration-line: none;
+}
+
+/* Especificidad 001 */
+/*ADVERTENCIA: color de fondo heredado de body --bg-color */
+p {
+  color: var(--text-color);
+  text-align: justify;
+  line-height: 1.5;
+}
+
+/* Especificidad: (0, 1, 2)*/
+nav[aria-label="migas"] ol {
+    font-size: 0.8em;
+    list-style: none;
+}
+
+
+/* Especificidad: (0, 2, 3)*/
+nav[aria-label="migas"] ol > li:last-child {
+    font-weight: bold;
+}
+
+/* Primer elemento: nombre del ciclista */
+/* Especificidad: (0, 1, 4) */
+section:has(picture) > ul > li:first-child {
+    font-size: 1.3em;
+    font-weight: bold;
+}
+
+/* Tercer elemento: nacionalidad */
+/* Especificidad: (0, 1, 4) */
+section:has(picture) > ul > li:nth-child(3) {
+    font-size: 1.3em;
+}
+
+/* Cuarto elemento: equipo */
+/* Especificidad: (0, 1, 4) */
+section:has(picture) > ul > li:nth-child(4) {
+    font-weight: bold;
+}
+
+/* Especificidad 001 */
+/*ADVERTENCIA: color de fondo heredado de body --bg-color */
+ul,
+ol {
+  color: var(--text-color);
+  list-style-position: inside;
+}
+
+/* Especificidad 002 */
+/*ADVERTENCIA: color de fondo heredado de body --bg-color */
+ul li,
+ol li {
+  color: var(--text-color);
+}
+
+/* Especificidad 001 */
+/*ADVERTENCIA: color de fondo heredado de body --bg-color */
+dl {
+  color: var(--text-color);
+}
+
+/* Especificidad 001 */
+/*ADVERTENCIA: color de fondo heredado de body --bg-color */
+dt {
+  color: var(--text-color);
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+/* Especificidad 001 */
+/*ADVERTENCIA: color de fondo heredado de body --bg-color */
+dd {
+  color: var(--text-color);
+  text-align: justify;
+}
+
+/* Especificidad 001 */
+table {
+  color: var(--text-color);
+  background-color: var(--bg-color);
+  border-collapse: collapse;
+  width: 100%;
+}
+
+/* Especificidad 002 */
+/*ADVERTENCIA: color de fondo heredado de body --bg-color */
+table th,
+table td {
+  border: 0.15rem solid var(--text-color);
+  padding: 0.8rem;
+  text-align: center;
+}
+
+/* Especificidad 002 */
+/*ADVERTENCIA: color de fondo heredado de body --bg-color */
+table th {
+  color: var(--text-color);
+}
+
+seach{
+  border: 0.1em solid var(--primary-color);
+}
+
+/* Especificidad: (0, 1, 1)*/
+/*ADVERTENCIA: color de fondo heredado de body --bg-color */
+input[type="search"]{
+  border: none;
+}
