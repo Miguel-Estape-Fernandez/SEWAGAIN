@@ -59,15 +59,13 @@ nav a[aria-current="page"] {
     text-underline-offset: 0.25em;
 }
 
-/*Especifidad 001*/
-header {
+/*Especifidad 001, 001*/
+header, footer {
   background-color: var(--primary-color);
 }
 
-/*Especifidad 001*/
-footer{
-  background-color: var(--primary-color);
-  color: var(--secondary-color-color);
+footer > p{
+  color: var(--secondary-color);
 }
 
 /* Especificidad 002, 002 */
